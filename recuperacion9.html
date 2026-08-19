@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let num = parseInt(prompt("Ingrese un número"));
+        let suma = 0;
+        let cant = 0;
+        while (num !== 0) {
+            if (num > 0) {
+                suma = suma + num;
+                cant = cant + 1;
+            }
+            num = parseInt(prompt("digite otro numero"));
+            }
+            if (cant > 0) {
+                let promedio = suma / cant;
+                alert("El promedio de los números: " + promedio);
+            } else {
+                alert("No se ingresaron números positivos.");
+            }
+    </script>
+</body>
+</html>

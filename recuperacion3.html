@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let venta = prompt("Ingrese el valor de la venta o escriba NO para terminar");
+        let cantidad = 0;
+        let total = 0;
+        while (venta != "NO") {
+            venta = parseFloat(venta);
+            if (venta > 0) {
+                total = total + venta;
+                cantidad++;
+            }d
+            venta = prompt("Ingrese el valor de la venta o escriba NO para terminar");
+        }
+        alert("Cantidad de ventas realizadas: " + cantidad);
+        alert("Valor total vendido: $" + total);
+    </script>
+</body>
+
+</html>

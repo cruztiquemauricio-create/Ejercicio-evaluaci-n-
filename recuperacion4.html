@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descuentos</title>
+</head>
+<body>
+    <script>
+        let valor = parseFloat(prompt("Ingrese un valor:"));
+        let descuento = 0;
+        if (valor < 100000) {
+            descuento = 0;
+        } else if (valor >= 100000 && valor <= 299999) {
+            descuento = valor * 0.10;
+        } else if (valor >= 300000) {
+            descuento = valor * 0.20;
+        }
+        alert("El valor del descuento es: $" + descuento);
+        alert("El valor total a pagar es: $" + (valor - descuento));
+    </script>
+</body>
+</html>

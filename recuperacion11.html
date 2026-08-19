@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let num = parseInt(prompt("Digite un número:"));
+        let pares = 0;
+        let impares = 0;
+        while (num != 0) {
+            if (num % 2 == 0) {
+                pares = pares + 1;
+            } else {
+                impares = impares + 1;
+            }
+            num = parseInt(prompt("digite hasta que deseas colocar el 0:"));
+        }
+        alert("Cantidad de números pares: " + pares);
+        alert("Cantidad de números impares: " + impares);
+    </script>
+</body>
+
+</html>
